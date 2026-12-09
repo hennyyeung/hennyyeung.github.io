@@ -1,6 +1,6 @@
 ---
 title: "An investigation of the phonetic variation of the word-initial /l/ and /n/ across regional varieties of Mandarin"
-date: 2026-06-01 00:00:00 +0000
+date: 2027-01-01 00:00:00 +0000
 selected: false
 pub: "Language and Speech"
 pub_last:
