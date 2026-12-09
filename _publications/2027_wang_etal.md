@@ -4,11 +4,11 @@ date: 2026-06-01 00:00:00 +0000
 selected: false
 pub: "Language and Speech"
 pub_last:
-pub_date: "2026"
+pub_date: "2027"
 semantic_scholar_id: 
 abstract: >-
   Uses classifier techniques to analyze the phonetics of accented consonants in regional Mandarin varieties.
-cover: /assets/images/covers/2026_wang_etal.jpg
+cover: /assets/images/covers/2027_wang_etal.jpg
 authors:
   - Fenqi Wang
   - Delin Deng
