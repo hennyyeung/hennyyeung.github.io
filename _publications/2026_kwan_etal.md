@@ -1,10 +1,10 @@
 ---
 title: "Child phonology in a language revitalization context: Evidence from Hul’q’umi’num"
-date: 2027-01-01 00:00:00 +0000
+date: 2026-12-15 00:00:00 +0000
 selected: true
 pub: "Journal of Child Language"
 pub_last:
-pub_date: "2027"
+pub_date: "2026"
 semantic_scholar_id: 
 abstract: >-
   Explores how child learn consonants in an Indigenous language, from caregivers who themselves learned it as a second language.
